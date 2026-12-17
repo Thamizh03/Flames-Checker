@@ -58,11 +58,11 @@ ENTER A GIRL NAME:
 
 2. Common Character Removal
 
-Name after removing same Character a :
+Name after removing  Character a :
     run
     piy
 
-Name after removing same Character r :
+Name after removing  Character r :
     un
     piy
 
