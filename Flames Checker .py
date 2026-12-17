@@ -43,7 +43,7 @@ for i in str1:
             total-=2
             str1=str1[:(str1.index(j))]+str1[(str1.index(j))+1:]
             str2=str2[:(str2.index(j))]+str2[(str2.index(j))+1:]
-            print("Name after removing same Character",str(i),":")
+            print("Name after removing Character",str(i),":")
             print("\t"+str1)
             print("\t"+str2) 
             break      
